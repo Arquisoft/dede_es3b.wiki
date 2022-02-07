@@ -6,17 +6,14 @@
 
 ### Reparto de tareas
 
-1 - Introduction and Goals
-    * Dani
-    * José
-2 - Architecture Constraints
-    * Pablo
-    * Tania (la que no sale en la ruleta :) )
-3 - System scope and context
-    * Martín
-    * Pablo (el que siempre sale en la ruleta :( )
-8 - Domain Model
-    -> Este punto lo realiza cada integrante, subiendo documentos al issue.
+1. Introduction and Goals
+    > Dani y José
+2. Architecture Constraints
+    > Pablo y Tania (la que no sale en la ruleta :) )
+3. System scope and context
+    > Martín y Pablo (el que siempre sale en la ruleta :( )
+8. Domain Model
+    > Este punto lo realiza cada integrante, subiendo documentos al issue.
 
 Anotación: Pablo realiza dos partes de la documentación porque salió en sorteo.
 
