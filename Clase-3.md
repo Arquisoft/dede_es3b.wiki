@@ -7,7 +7,7 @@
 - [Componentes de solid-react](https://github.com/inrupt/solid-ui-react)
 
 ## Temas tratados
-Lo lentin que va Sam
+
 
 ## Participantes 
 - [x] Daniel Pascual López, UO269728
