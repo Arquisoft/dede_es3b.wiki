@@ -1,6 +1,6 @@
 # Reunión en clase
 ## Fecha
-7/02/22
+31/01/22
 ## Temas tratados
 Se hablo sobre los pull requests y se planeo una Reunión para el siguiente día.
 
