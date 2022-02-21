@@ -1,4 +1,6 @@
 # Reunión en casa
+## Fecha
+7/02/22
 ## Temas tratados
  - Organización de la documentación.
  - Reparto de tareas.
