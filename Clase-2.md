@@ -1,4 +1,6 @@
 # Reunión en clase
+## Fecha
+7/02/22
 ## Temas tratados
 Se planeo una Reunión para la tarde sobre las tecnologías a utilizar y repartir el trabajo sobre la documentación.
 
