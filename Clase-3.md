@@ -1,4 +1,6 @@
 # Reunión en clase
+## Fecha
+14/02/22
 ## Cosas dadas en clase
 - [CodePen](https://codepen.io/?cursor=ZD0xJm89MCZwPTEmdj02NzI3Ng==)
 - [MERN](https://www.mongodb.com/languages/mern-stack-tutorial)
