@@ -1,3 +1,5 @@
+# Fecha: 23/02/2022
+
 ## Asistentes
 
 - [x] Daniel Pascual López - UO269728
