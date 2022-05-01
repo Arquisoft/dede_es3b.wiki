@@ -8,7 +8,8 @@ Para el Backend se usa Nodejs por el conocimiento que tenia ya el equipo.
 Para calcular las distancias se usara la api de MAPBOX
 ## 5. Despliegue en AWS
 Como host del despliegue se eligió AWS por recomendación y ya que en el momento, Heroku pasaba por un problema de verificación.
-
+## 6. Almacenamiento de Imagenase
+Se usa Cloudiary para el almacenamiento de la imágenes y se referenciaran con un enlace, ya que en local no hay que guardarlas.
 
 
  
