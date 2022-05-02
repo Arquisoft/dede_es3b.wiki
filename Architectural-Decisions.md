@@ -10,6 +10,7 @@ Para calcular las distancias se usara la api de MAPBOX
 Como host del despliegue se eligió AWS por recomendación y ya que en el momento, Heroku pasaba por un problema de verificación.
 ## 6. Almacenamiento de Imagenase
 Se usa Cloudiary para el almacenamiento de la imágenes y se referenciaran con un enlace, ya que en local no hay que guardarlas.
-
+## 7. Usar una dirección elástica.
+Para no tener que cambiar de dirección cada vez que se reinicia las maquinas de Amazon se decidió crear una dirección elástica para que este fija  
 
  
