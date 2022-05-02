@@ -12,3 +12,5 @@
 ## Casa
 * [Casa 1](https://github.com/Arquisoft/dede_es3b/wiki/Casa-1)
 * [Casa 2](https://github.com/Arquisoft/dede_es3b/wiki/Casa-2)
+# Decisiones Arquitectónicas
+[Decisiones](https://github.com/Arquisoft/dede_es3b/wiki/Architectural-Decisions)
