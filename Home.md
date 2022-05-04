@@ -1,6 +1,6 @@
 # Reuniones
 ## Clase
-* [Clase 1](https://github.com/Arquisoft/dede_es3b/wiki/Clase-1)
+* [Clase 1](https://github.com/Arquisoft/dede_es3b/wiki/Clase-1-31-01-22)
 * [Clase 2](https://github.com/Arquisoft/dede_es3b/wiki/Clase-2)
 * [Clase 3](https://github.com/Arquisoft/dede_es3b/wiki/Clase-3)
 * [Clase 4](https://github.com/Arquisoft/dede_es3b/wiki/Clase-4)
